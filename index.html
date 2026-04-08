@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIRBRIDGE | 국제특송 · 항공 · 해운 물류 파트너</title>
+  <meta name="description" content="국제특송, 항공화물, 해상화물, 중국·베트남 특송, 중량화물 비교견적까지. AIRBRIDGE가 기업 물류에 맞는 실무형 솔루션을 제공합니다." />
+  <meta name="theme-color" content="#0d1117" />
+  <meta property="og:title" content="AIRBRIDGE | 국제특송 · 항공 · 해운 물류 파트너" />
+  <meta property="og:description" content="국제특송부터 AIR & OCEAN CARGO, 중량화물 비교견적까지. 빠르고 정확한 국제물류 파트너 AIRBRIDGE." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg:#0b1020;
+      --bg2:#0f172a;
+      --surface:#101826;
+      --surface2:#172033;
+      --line:#24314a;
+      --line2:#30405f;
+      --text:#e5ecf6;
+      --muted:#9db0cc;
+      --muted2:#7f93b0;
+      --cyan:#22d3ee;
+      --cyan2:#67e8f9;
+      --purple:#a78bfa;
+      --green:#34d399;
+      --amber:#fbbf24;
+      --red:#f87171;
+      --max:1180px;
+      --radius:18px;
+      --shadow:0 20px 60px rgba(0,0,0,.28);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter, Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;background:linear-gradient(180deg,#0a0f1d 0%, #0b1020 45%, #0f172a 100%);color:var(--text);line-height:1.65;letter-spacing:-.01em}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%}
+    .wrap{width:min(calc(100% - 40px), var(--max));margin:0 auto}
+    .eyebrow{display:inline-flex;gap:10px;align-items:center;padding:8px 14px;border:1px solid rgba(103,232,249,.2);border-radius:999px;background:rgba(34,211,238,.08);color:var(--cyan2);font-size:13px;font-weight:700}
+    .eyebrow::before{content:'';width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 0 6px rgba(34,211,238,.08)}
+    .section{padding:96px 0}
+    .section-head{max-width:720px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:14px 0 14px}
+    .section-head p{color:var(--muted);font-size:17px;margin:0}
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(8,12,24,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+    .brand{display:flex;align-items:center;gap:14px;font-weight:800}
+    .brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--purple));display:grid;place-items:center;color:white;font-weight:900;box-shadow:0 12px 30px rgba(34,211,238,.2)}
+    .brand-text{display:flex;flex-direction:column;line-height:1.08}
+    .brand-text strong{font-size:16px;letter-spacing:.04em}
+    .brand-text span{font-size:12px;color:var(--muted)}
+    .nav-links{display:flex;align-items:center;gap:24px}
+    .nav-links a{font-size:14px;color:var(--muted);font-weight:600}
+    .nav-links a:hover{color:var(--text)}
+    .nav-cta{display:flex;align-items:center;gap:10px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:14px;border:1px solid transparent;font-weight:800;transition:.18s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:linear-gradient(135deg,var(--cyan),#0ea5e9);color:#06111d;box-shadow:0 10px 30px rgba(34,211,238,.24)}
+    .btn-secondary{border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:var(--text)}
+    .btn-ghost{border-color:rgba(103,232,249,.18);background:rgba(34,211,238,.05);color:var(--cyan2)}
+    .hero{padding:72px 0 44px;position:relative;overflow:hidden}
+    .hero::before,.hero::after{content:'';position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
+    .hero::before{width:420px;height:420px;right:-120px;top:-40px;background:rgba(34,211,238,.18)}
+    .hero::after{width:340px;height:340px;left:-120px;bottom:-40px;background:rgba(167,139,250,.16)}
+    .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:34px;align-items:center}
+    .hero h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:18px 0 18px;letter-spacing:-.04em}
+    .hero p{font-size:18px;color:var(--muted);max-width:760px;margin:0 0 28px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:12px}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:14px;font-weight:600}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.09);border-radius:26px;padding:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .hero-card::before{content:'';position:absolute;inset:auto auto -40px -30px;width:180px;height:180px;border-radius:50%;background:rgba(34,211,238,.12);filter:blur(20px)}
+    .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+    .stat{padding:18px;border-radius:18px;background:rgba(12,20,34,.9);border:1px solid rgba(255,255,255,.06)}
+    .stat strong{display:block;font-size:28px;line-height:1;margin-bottom:8px}
+    .stat span{color:var(--muted);font-size:14px}
+    .mini-card{display:grid;gap:10px;padding:18px;border-radius:18px;background:rgba(10,16,29,.72);border:1px solid rgba(103,232,249,.12);margin-top:14px}
+    .mini-card b{font-size:16px}
+    .mini-card p{margin:0;color:var(--muted);font-size:14px}
+    .grid-4,.grid-3,.grid-2{display:grid;gap:18px}
+    .grid-4{grid-template-columns:repeat(4,1fr)}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+    .service-card{display:flex;flex-direction:column;gap:14px;min-height:100%}
+    .icon{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,rgba(34,211,238,.15),rgba(167,139,250,.18));border:1px solid rgba(103,232,249,.16)}
+    .service-card h3,.value h3,.flow-card h3{margin:0;font-size:22px}
+    .service-card p,.value p,.flow-card p,.contact-card p{margin:0;color:var(--muted)}
+    .service-card ul,.bullet{padding-left:18px;margin:0;color:var(--muted)}
+    .service-card li,.bullet li{margin:6px 0}
+    .split-panel{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+    .highlight{color:var(--cyan2)}
+    .numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .number{padding:18px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .number strong{display:block;font-size:32px;line-height:1;margin-bottom:8px}
+    .number span{color:var(--muted);font-size:14px}
+    .ribbon{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .ribbon span{padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:var(--muted);font-size:14px;font-weight:700}
+    .flow{position:relative}
+    .flow::before{content:'';position:absolute;left:22px;top:20px;bottom:20px;width:2px;background:linear-gradient(180deg,rgba(34,211,238,.6),rgba(167,139,250,.35));opacity:.5}
+    .flow-card{position:relative;padding-left:68px}
+    .flow-step{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--purple));display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 12px 30px rgba(34,211,238,.15)}
+    .value{padding:24px}
+    .quote-wrap{display:grid;grid-template-columns:.94fr 1.06fr;gap:20px}
+    .contact-card{display:grid;gap:14px}
+    .contact-list{display:grid;gap:10px;margin-top:8px}
+    .contact-item{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .contact-item strong{display:block;font-size:15px;margin-bottom:2px}
+    .contact-item span,.contact-item a{font-size:14px;color:var(--muted)}
+    form{display:grid;gap:14px}
+    .field-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .field{display:grid;gap:8px}
+    .field label{font-size:13px;color:var(--muted);font-weight:700}
+    .field input,.field textarea,.field select{width:100%;padding:14px 15px;border-radius:14px;background:#0b1322;border:1px solid rgba(255,255,255,.08);color:var(--text);font:inherit;outline:none}
+    .field input:focus,.field textarea:focus,.field select:focus{border-color:rgba(103,232,249,.45);box-shadow:0 0 0 4px rgba(34,211,238,.08)}
+    .field textarea{min-height:154px;resize:vertical}
+    .form-note{color:var(--muted);font-size:13px}
+    .company{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .company .card{height:100%}
+    .subtle{color:var(--muted)}
+    .badge-line{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+    .badge-line span{padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:13px;font-weight:700}
+    .cta-band{padding:34px;border-radius:28px;background:linear-gradient(135deg,rgba(34,211,238,.12),rgba(167,139,250,.12));border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:var(--shadow)}
+    .cta-band h3{font-size:28px;line-height:1.15;margin:0 0 10px}
+    .cta-band p{margin:0;color:var(--muted);max-width:680px}
+    footer{padding:36px 0 50px;border-top:1px solid rgba(255,255,255,.06);background:rgba(0,0,0,.12)}
+    .footer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}
+    .footer-note{color:var(--muted);font-size:14px}
+    .footer-links{display:flex;flex-wrap:wrap;gap:16px;justify-content:flex-end}
+    .footer-links a{color:var(--muted);font-size:14px;font-weight:700}
+    .mobile-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:var(--text)}
+    @media (max-width: 1080px){
+      .hero-grid,.split-panel,.quote-wrap,.company,.footer-grid{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:repeat(2,1fr)}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .numbers{grid-template-columns:1fr}
+    }
+    @media (max-width: 760px){
+      .wrap{width:min(calc(100% - 28px), var(--max))}
+      .section{padding:74px 0}
+      .nav{height:72px}
+      .mobile-toggle{display:grid;place-items:center}
+      .nav-links{position:fixed;inset:72px 14px auto 14px;display:none;flex-direction:column;align-items:flex-start;background:rgba(8,12,24,.96);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+      .nav-links.open{display:flex}
+      .nav-cta{display:none}
+      .hero{padding-top:42px}
+      .hero-actions,.hero-meta{flex-direction:column;align-items:stretch}
+      .btn{width:100%}
+      .grid-4,.grid-3,.grid-2,.field-grid{grid-template-columns:1fr}
+      .hero-card,.card,.cta-band{padding:20px}
+      .section-head p,.hero p{font-size:16px}
+      .footer-links{justify-content:flex-start}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"(주) 에어브리지",
+    "url":"https://airbridge.kr",
+    "telephone":"032-502-1880",
+    "email":"cs@airos.co.kr",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"수변로 19번길 5 새한빌딩 1층 101호, 102호",
+      "addressLocality":"부평구",
+      "addressRegion":"인천광역시",
+      "addressCountry":"KR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="AIRBRIDGE 홈으로 이동">
+        <div class="brand-mark">AB</div>
+        <div class="brand-text">
+          <strong>AIRBRIDGE</strong>
+          <span>국제특송 · AIR &amp; OCEAN CARGO</span>
+        </div>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="메뉴 열기">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">서비스</a>
+        <a href="#strengths">왜 에어브리지인가</a>
+        <a href="#process">진행 프로세스</a>
+        <a href="./calculator/">운임계산기</a>
+        <a href="#company">회사소개</a>
+        <a href="#contact">문의하기</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-secondary" href="tel:032-502-1880">전화 상담</a>
+        <a class="btn btn-primary" href="#contact">견적 문의</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">기업 물류를 위한 실무형 파트너</span>
+          <h1>국제특송부터 항공·해운까지<br/>빠르고 정확하게 연결합니다</h1>
+          <p>
+            AIRBRIDGE는 글로벌 특송, AIR &amp; OCEAN CARGO, 중국·베트남 특송,
+            중량화물 비교견적까지 기업 물류에 필요한 핵심 서비스를 한 곳에서 제공합니다.
+            빠른 응답과 맞춤형 제안으로 복잡한 국제운송을 더 단순하게 만듭니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">견적 문의하기</a>
+            <a class="btn btn-secondary" href="./calculator/">운임 계산기 바로가기</a>
+            <a class="btn btn-ghost" href="mailto:cs@airos.co.kr">이메일 상담</a>
+          </div>
+          <div class="hero-meta">
+            <span class="chip">📞 032-502-1880</span>
+            <span class="chip">✉️ cs@airos.co.kr</span>
+            <span class="chip">📍 인천광역시 부평구 수변로 19번길 5 새한빌딩 1층</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="eyebrow">빠른 문의 전환 구조</div>
+          <h2 style="font-size:30px;line-height:1.15;margin:18px 0 8px;">바로 행동하게 만드는 홈페이지</h2>
+          <p style="margin:0;color:var(--muted);font-size:15px;">
+            서비스 소개만 하는 사이트가 아니라, 방문자가 바로 계산하고 문의하도록 설계했습니다.
+          </p>
+          <div class="stat-grid">
+            <div class="stat"><strong>5</strong><span>핵심 서비스 카테고리</span></div>
+            <div class="stat"><strong>1</strong><span>독립 운임 계산기 페이지</span></div>
+            <div class="stat"><strong>100kg+</strong><span>중량화물 비교견적 강조</span></div>
+            <div class="stat"><strong>24/7</strong><span>웹에서 상시 문의 접수</span></div>
+          </div>
+          <div class="mini-card">
+            <b>핵심 CTA</b>
+            <p>견적 문의 · 전화 상담 · 운임 계산기</p>
+          </div>
+          <div class="mini-card">
+            <b>주요 대응 범위</b>
+            <p>국제특송 / 항공 수출입 / 해상 수출입 / 중국·베트남 특송 / 중량화물</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Business Area</span>
+          <h2>복잡한 국제물류를 <span class="highlight">명확한 서비스 구조</span>로 정리했습니다</h2>
+          <p>
+            기존 사이트의 핵심 업무를 정리하고, 문의 전환이 잘 일어나는 순서로 재배치했습니다.
+            고객은 필요한 서비스부터 빠르게 찾고 바로 상담으로 연결할 수 있습니다.
+          </p>
+        </div>
+        <div class="grid-4">
+          <article class="card service-card">
+            <div class="icon">✈️</div>
+            <h3>국제특송</h3>
+            <p>DHL, FedEx, UPS 기반 국제특송 대응. 시급한 발송과 정기 발송 모두 빠르게 검토합니다.</p>
+            <ul>
+              <li>긴급 발송 및 샘플 화물 대응</li>
+              <li>운송사별 조건 비교 안내</li>
+              <li>서류 / 물품 구분 대응</li>
+            </ul>
+          </article>
+          <article class="card service-card">
+            <div class="icon">🛫</div>
+            <h3>AIR CARGO</h3>
+            <p>항공 수출입 Cargo Handling, Door to Door, 통관 연계까지 실무형으로 운영합니다.</p>
+            <ul>
+              <li>항공 수출입 화물 Handling</li>
+              <li>삼국간 국제운송 / Sea &amp; Air</li>
+              <li>위험물 · 특수화물 · 적하보험</li>
+            </ul>
+          </article>
+          <article class="card service-card">
+            <div class="icon">🚢</div>
+            <h3>OCEAN CARGO</h3>
+            <p>FCL, LCL, 벌크, 특수화물까지 해상 수출입 운송을 체계적으로 지원합니다.</p>
+            <ul>
+              <li>수출입 FCL / LCL Handling</li>
+              <li>Packing · Shoring · 통관 연계</li>
+              <li>정기 스케줄 및 안정적 Booking</li>
+            </ul>
+          </article>
+          <article class="card service-card">
+            <div class="icon">📦</div>
+            <h3>중국·베트남 특송</h3>
+            <p>중국·베트남향 물류에 특화된 빠른 운송 옵션을 안내하고, 품목별 조건을 세밀하게 검토합니다.</p>
+            <ul>
+              <li>전기·전자·기계 부품 대응</li>
+              <li>항공 / 해상 일정 선택 가능</li>
+              <li>상담 기반 맞춤 운송 제안</li>
+            </ul>
+          </article>
+        </div>
+        <div class="card" style="margin-top:18px;">
+          <div class="split-panel">
+            <div>
+              <span class="eyebrow">Heavy Cargo Advantage</span>
+              <h3 style="font-size:30px;line-height:1.2;margin:18px 0 12px;">100kg 이상 화물은 <span class="highlight">비교견적</span>이 경쟁력입니다</h3>
+              <p class="subtle" style="margin:0 0 12px;">
+                AIRBRIDGE는 중량화물에 대해 Air Cargo와 특송 운임을 비교 검토하여,
+                고객 상황에 더 적합한 운송 방식을 제안하는 데 강점이 있습니다.
+              </p>
+              <ul class="bullet">
+                <li>특송 vs 카고 방식 비교 안내</li>
+                <li>유류할증료 및 주요 비용 요소 검토</li>
+                <li>빠른 실견적 연결과 일정 제안</li>
+              </ul>
+            </div>
+            <div>
+              <div class="numbers">
+                <div class="number"><strong>100kg+</strong><span>중량화물 비교견적 핵심 구간</span></div>
+                <div class="number"><strong>Door to Door</strong><span>실무 대응 범위 확장</span></div>
+                <div class="number"><strong>맞춤 제안</strong><span>화물 조건별 운송 방식 검토</span></div>
+              </div>
+              <div class="ribbon">
+                <span>국제특송</span>
+                <span>항공 수출입</span>
+                <span>해상 수출입</span>
+                <span>중량화물</span>
+                <span>특수화물</span>
+                <span>통관 연계</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="strengths" style="padding-top:0;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Why AIRBRIDGE</span>
+          <h2>단순 운송이 아니라 <span class="highlight">실무 대응력</span>으로 차이를 만듭니다</h2>
+          <p>
+            참고 사이트의 신뢰형 메시지 구조를 반영하되,
+            AIRBRIDGE만의 장점인 비교견적·빠른 응답·업무 현실성을 전면에 배치했습니다.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card value">
+            <h3>빠른 응답</h3>
+            <p>화물 정보와 목적지만 전달해도 빠르게 검토하고, 필요한 경우 바로 실견적으로 연결합니다.</p>
+          </article>
+          <article class="card value">
+            <h3>맞춤형 제안</h3>
+            <p>서류/물품, 긴급도, 중량, 국가별 특성에 따라 가장 적합한 운송 옵션을 안내합니다.</p>
+          </article>
+          <article class="card value">
+            <h3>비교 중심 상담</h3>
+            <p>특송과 카고, 일정과 비용, 실무 리스크를 함께 검토하여 의사결정을 더 쉽게 돕습니다.</p>
+          </article>
+          <article class="card value">
+            <h3>중량화물 강점</h3>
+            <p>100kg 이상 화물의 경쟁력 있는 비교견적 포지션을 메인 영업 포인트로 강화했습니다.</p>
+          </article>
+          <article class="card value">
+            <h3>한 곳에서 연결</h3>
+            <p>국제특송, 항공, 해상, 중국·베트남 특송까지 여러 채널을 하나의 창구에서 상담합니다.</p>
+          </article>
+          <article class="card value">
+            <h3>영업형 홈페이지 구조</h3>
+            <p>메인, 서비스, 문의, 계산기 동선을 짧게 설계해 방문자가 실제 문의까지 이어지도록 만들었습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process" style="padding-top:0;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Process</span>
+          <h2>처음 문의하셔도 <span class="highlight">쉽고 빠르게</span> 진행됩니다</h2>
+          <p>실제 상담 흐름을 기준으로 홈페이지 내용을 구성했습니다. 방문자가 바로 다음 행동을 이해할 수 있습니다.</p>
+        </div>
+        <div class="card flow">
+          <div class="grid-2">
+            <article class="flow-card">
+              <div class="flow-step">1</div>
+              <h3>문의 접수</h3>
+              <p>국가, 품목, 중량, 일정 등 핵심 정보만 전달해 주세요. 홈페이지 문의폼 또는 이메일로 접수 가능합니다.</p>
+            </article>
+            <article class="flow-card">
+              <div class="flow-step">2</div>
+              <h3>운송 방식 검토</h3>
+              <p>특송, 항공, 해상 중 어떤 방식이 적합한지 빠르게 판단하고 필요한 추가 정보를 요청드립니다.</p>
+            </article>
+            <article class="flow-card">
+              <div class="flow-step">3</div>
+              <h3>비교견적 제안</h3>
+              <p>특히 중량화물은 비용과 일정 측면에서 비교견적이 중요하므로 실무 중심으로 제안합니다.</p>
+            </article>
+            <article class="flow-card">
+              <div class="flow-step">4</div>
+              <h3>출고 및 후속 대응</h3>
+              <p>운송 방식이 확정되면 출고와 필요한 실무 절차를 연결하고, 진행 중 문의에도 신속하게 대응합니다.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator" style="padding-top:0;">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h3>국제특송 운임 계산기를 별도 페이지로 완성했습니다</h3>
+            <p>업로드해주신 계산기를 브랜드 톤에 맞춰 사이트 구조 안에 편입했습니다. 예상 운임을 먼저 확인하고 정확한 실견적으로 이어질 수 있습니다.</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="./calculator/">계산기 열기</a>
+            <a class="btn btn-secondary" href="#contact">실견적 문의</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="company">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Company</span>
+          <h2>고객과 오래 가는 <span class="highlight">물류 파트너</span>가 되겠습니다</h2>
+          <p>
+            기존 사이트와 참고 사이트의 신뢰 메시지를 바탕으로,
+            과장보다 책임감과 실무 대응력을 중심으로 회사소개를 재구성했습니다.
+          </p>
+        </div>
+        <div class="company">
+          <article class="card">
+            <h3 style="font-size:28px;line-height:1.2;margin:0 0 14px;">(주) 에어브리지 소개</h3>
+            <p class="subtle" style="margin:0 0 16px;">
+              AIRBRIDGE는 국제특송, 항공화물, 해상화물, 중국·베트남 특송,
+              중량화물 비교견적 등 기업 물류에 필요한 핵심 서비스를 제공하는 물류 파트너입니다.
+            </p>
+            <p class="subtle" style="margin:0 0 16px;">
+              변화가 빠른 국제운송 환경 속에서도 고객 요구를 빠르게 이해하고,
+              더 효율적인 운송 방식을 제안하는 것을 최우선으로 생각합니다.
+              단순히 운송을 연결하는 데 그치지 않고, 일정·비용·실무 편의성을 함께 검토하는 파트너가 되고자 합니다.
+            </p>
+            <div class="badge-line">
+              <span>국제특송</span>
+              <span>AIR CARGO</span>
+              <span>OCEAN CARGO</span>
+              <span>중량화물 비교견적</span>
+              <span>중국·베트남 특송</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3 style="font-size:28px;line-height:1.2;margin:0 0 14px;">기본 정보</h3>
+            <div class="contact-list">
+              <div class="contact-item">
+                <div>🏢</div>
+                <div><strong>회사명</strong><span>(주) 에어브리지</span></div>
+              </div>
+              <div class="contact-item">
+                <div>👤</div>
+                <div><strong>대표자</strong><span>호영준</span></div>
+              </div>
+              <div class="contact-item">
+                <div>🧾</div>
+                <div><strong>사업자번호</strong><span>122-81-87460</span></div>
+              </div>
+              <div class="contact-item">
+                <div>📍</div>
+                <div><strong>주소</strong><span>인천광역시 부평구 수변로 19번길 5 새한빌딩 1층 101호, 102호</span></div>
+              </div>
+              <div class="contact-item">
+                <div>☎️</div>
+                <div><strong>대표전화</strong><a href="tel:032-502-1880">032-502-1880</a></div>
+              </div>
+              <div class="contact-item">
+                <div>📠</div>
+                <div><strong>팩스</strong><span>032-502-3020</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" style="padding-top:0;">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Contact</span>
+          <h2>바로 견적을 요청할 수 있도록 <span class="highlight">문의 페이지</span>도 완성했습니다</h2>
+          <p>
+            정적 홈페이지에서도 바로 사용할 수 있도록 이메일 기반 문의 전송 방식으로 구현했습니다.
+            입력한 정보는 메일 작성창으로 정리되어, 즉시 AIRBRIDGE 상담 메일로 보낼 수 있습니다.
+          </p>
+        </div>
+        <div class="quote-wrap">
+          <article class="card contact-card">
+            <h3 style="font-size:28px;line-height:1.2;margin:0;">문의 / 오시는 길</h3>
+            <p>견적이 급하시면 전화로 먼저 문의하시고, 상세 내용은 이메일 또는 문의폼으로 전달해 주세요.</p>
+            <div class="contact-list">
+              <div class="contact-item">
+                <div>📞</div>
+                <div><strong>전화 상담</strong><a href="tel:032-502-1880">032-502-1880</a></div>
+              </div>
+              <div class="contact-item">
+                <div>✉️</div>
+                <div><strong>이메일</strong><a href="mailto:cs@airos.co.kr">cs@airos.co.kr</a></div>
+              </div>
+              <div class="contact-item">
+                <div>📍</div>
+                <div><strong>오시는 길</strong><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C+%EB%B6%80%ED%8F%89%EA%B5%AC+%EC%88%98%EB%B3%80%EB%A1%9C+19%EB%B2%88%EA%B8%B8+5+%EC%83%88%ED%95%9C%EB%B9%8C%EB%94%A9">새한빌딩 위치 열기</a></div>
+              </div>
+              <div class="contact-item">
+                <div>🕘</div>
+                <div><strong>안내</strong><span>송도지점은 폐업하여 본 사이트에서 제외했습니다.</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <form id="quoteForm">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="companyName">회사명</label>
+                  <input id="companyName" name="companyName" placeholder="예: ABC Trading" required />
+                </div>
+                <div class="field">
+                  <label for="personName">담당자명</label>
+                  <input id="personName" name="personName" placeholder="예: 홍길동" required />
+                </div>
+                <div class="field">
+                  <label for="phone">연락처</label>
+                  <input id="phone" name="phone" placeholder="예: 010-1234-5678" required />
+                </div>
+                <div class="field">
+                  <label for="email">이메일</label>
+                  <input id="email" name="email" type="email" placeholder="example@company.com" required />
+                </div>
+                <div class="field">
+                  <label for="origin">출발지</label>
+                  <input id="origin" name="origin" placeholder="예: 인천" />
+                </div>
+                <div class="field">
+                  <label for="destination">도착지</label>
+                  <input id="destination" name="destination" placeholder="예: 독일 / 미국 / 베트남" required />
+                </div>
+                <div class="field">
+                  <label for="cargoType">희망 운송 방식</label>
+                  <select id="cargoType" name="cargoType">
+                    <option>국제특송</option>
+                    <option>AIR CARGO</option>
+                    <option>OCEAN CARGO</option>
+                    <option>중국·베트남 특송</option>
+                    <option>중량화물 비교견적</option>
+                    <option>상담 후 결정</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="weight">대략 중량 / 수량</label>
+                  <input id="weight" name="weight" placeholder="예: 120kg / 5 C/T" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="message">문의 내용</label>
+                <textarea id="message" name="message" placeholder="품목, 일정, 요청사항 등을 자유롭게 작성해 주세요."></textarea>
+              </div>
+              <div class="form-note">※ 문의하기 버튼을 누르면 기본 메일 앱이 열리며, 입력한 내용이 자동으로 정리됩니다.</div>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button type="submit" class="btn btn-primary">문의하기</button>
+                <a class="btn btn-secondary" href="mailto:cs@airos.co.kr">이메일만 바로 열기</a>
+              </div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px;">
+          <div class="brand-mark">AB</div>
+          <div class="brand-text">
+            <strong>AIRBRIDGE</strong>
+            <span>국제특송 · 항공 · 해운 물류 파트너</span>
+          </div>
+        </div>
+        <div class="footer-note">
+          (주) 에어브리지 · 대표자 호영준 · 사업자번호 122-81-87460<br/>
+          인천광역시 부평구 수변로 19번길 5 새한빌딩 1층 101호, 102호<br/>
+          TEL 032-502-1880 · FAX 032-502-3020 · E-mail cs@airos.co.kr
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#services">서비스</a>
+        <a href="./calculator/">운임계산기</a>
+        <a href="#company">회사소개</a>
+        <a href="#contact">문의하기</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle?.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const subject = `[AIRBRIDGE 홈페이지 문의] ${data.get('companyName') || ''} / ${data.get('destination') || ''}`;
+      const body = [
+        'AIRBRIDGE 홈페이지 문의 내용',
+        '',
+        `회사명: ${data.get('companyName') || ''}`,
+        `담당자명: ${data.get('personName') || ''}`,
+        `연락처: ${data.get('phone') || ''}`,
+        `이메일: ${data.get('email') || ''}`,
+        `출발지: ${data.get('origin') || ''}`,
+        `도착지: ${data.get('destination') || ''}`,
+        `희망 운송 방식: ${data.get('cargoType') || ''}`,
+        `대략 중량/수량: ${data.get('weight') || ''}`,
+        '',
+        '문의 내용',
+        `${data.get('message') || ''}`,
+      ].join('
+');
+      window.location.href = `mailto:cs@airos.co.kr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>
